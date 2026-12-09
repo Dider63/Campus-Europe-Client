@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eaf8ff">
+  <title>Sign in | Nahid Global Education</title>
+  <link rel="icon" type="image/png" href="/images/nahid-global-education-logo.png">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/auth-visa-template.css">
+  <script defer src="/js/app.js"></script>
+  <script defer src="/js/auth.js"></script>
+</head>
+<body class="auth-page auth-template-v2 auth-template-v3">
+  <header class="auth-template-header">
+    <a class="auth-template-brand" href="/" aria-label="Nahid Global Education home">
+      <img src="/images/nahid-global-education-logo.png" alt="Nahid Global Education logo">
+      <span><strong>Nahid</strong><small>Global Education</small></span>
+    </a>
+    <a class="auth-top-home" href="/">Back to home</a>
+  </header>
+  <main class="auth-shell auth-shell-login">
+    <section class="auth-aside" aria-labelledby="auth-intro-title">
+      <span class="eyebrow">WELCOME BACK</span>
+      <h1 id="auth-intro-title">Your next<br>chapter starts<br>with a clear plan.</h1>
+      <p>Sign in to continue your application, manage your documents, and follow your journey with Nahid Global Education.</p>
+      <strong class="auth-tagline">YOUR JOURNEY, YOUR NEXT STEP<span aria-hidden="true"> ✦</span></strong>
+    </section>
+    <section class="auth-card" aria-labelledby="auth-card-title">
+      <div class="auth-card-heading">
+        <img src="/images/nahid-global-education-logo.png" alt="Nahid Global Education logo">
+        <h2 id="auth-card-title">Welcome back</h2>
+        <span class="auth-card-label">SECURE ACCOUNT ACCESS</span>
+        <p>Enter your account details to continue to your workspace.</p>
+      </div>
+      <form id="login-form" class="stack-form">
+        <label>Username
+          <input name="username" type="text" autocomplete="username" required maxlength="80" placeholder="Your username">
+        </label>
+        <label>Password
+          <input name="password" type="password" autocomplete="current-password" required maxlength="200" placeholder="Your password">
+        </label>
+        <button class="button button-full" type="submit">Sign in</button>
+      </form>
+      <p class="auth-switch">New to Nahid Global Education? <a href="/register.html">Create an account</a></p>
+    </section>
+  </main>
+</body>
+</html>
