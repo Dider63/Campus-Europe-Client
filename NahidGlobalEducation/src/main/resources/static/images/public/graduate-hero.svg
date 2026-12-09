@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 610" role="img" aria-label="Illustration of a graduating student and international university campus">
+<defs><linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#bde4e9"/><stop offset="1" stop-color="#e7eef6"/></linearGradient><linearGradient id="gown" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#123e66"/><stop offset="1" stop-color="#082940"/></linearGradient><linearGradient id="shirt" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#dce7eb"/></linearGradient><linearGradient id="ground" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#c6e6e4"/><stop offset="1" stop-color="#94cbca"/></linearGradient></defs>
+<ellipse cx="378" cy="297" rx="273" ry="269" fill="url(#ring)" opacity=".74"/><circle cx="385" cy="285" r="215" fill="#d9f0ef" opacity=".6"/>
+<path d="M110 510Q320 464 603 510L635 590H60Z" fill="url(#ground)"/><path d="M74 556Q375 512 657 560" stroke="#a3cfcd" stroke-width="5" fill="none"/>
+<!-- university building -->
+<g transform="translate(394 230)"><rect x="15" y="73" width="205" height="224" rx="5" fill="#f2ede1"/><rect x="25" y="99" width="186" height="194" fill="#dae6e7"/><path d="M0 76L119 3L238 76Z" fill="#154764"/><path d="M16 72L118 18L221 72Z" fill="#e6ae63"/><rect x="13" y="70" width="212" height="15" rx="3" fill="#fff9e8"/><rect x="13" y="275" width="212" height="15" fill="#fff7e8"/><g fill="#fffdf6" stroke="#b6cdd5" stroke-width="2"><rect x="33" y="106" width="29" height="171" rx="8"/><rect x="79" y="106" width="29" height="171" rx="8"/><rect x="126" y="106" width="29" height="171" rx="8"/><rect x="173" y="106" width="29" height="171" rx="8"/></g><rect x="95" y="221" width="43" height="58" fill="#1f5a78"/><path d="M109 221v-20q8-13 15 0v20" fill="#d8b476"/></g>
+<!-- flying shapes -->
+<g fill="none" stroke="#91bfc3" stroke-width="3" opacity=".7"><path d="M133 110q-16-13-28 0m27-1q12-12 25-1"/><path d="M550 108q-13-8-21 0m20 0q8-8 19 0"/></g><circle cx="165" cy="221" r="10" fill="#e5b46b" opacity=".85"/><circle cx="619" cy="186" r="7" fill="#1c94a0" opacity=".7"/>
+<!-- graduation portrait shadow -->
+<ellipse cx="295" cy="541" rx="210" ry="35" fill="#2e727e" opacity=".13"/>
+<!-- shoulders and gown -->
+<path d="M144 535Q150 414 208 387L271 365L343 368Q420 385 460 471L483 572H109Z" fill="url(#gown)"/>
+<path d="M255 380l38 96 43-99 32 14-57 166-75-165Z" fill="#f4f9fa"/><path d="M254 385L294 457 269 492 216 388Z" fill="#e5b257"/><path d="M338 384L296 457l26 35 57-104Z" fill="#e5b257"/>
+<path d="M133 525Q117 452 166 427L215 413 224 501 196 572H111Z" fill="#12476c"/><path d="M461 525Q469 452 421 426L376 408 370 503 396 572H484Z" fill="#154f77"/>
+<!-- neck -->
+<path d="M270 333h65v57q-33 35-65 0Z" fill="#c58d68"/>
+<!-- hair behind face -->
+<path d="M229 225Q210 157 277 138q90-26 109 67l-7 132q-6 36-23 52l-110-10q-35-38-32-92Z" fill="#172f38"/>
+<!-- face -->
+<path d="M237 213Q240 153 297 156q68 0 74 70l-11 89q-18 47-62 49-45-2-63-54Z" fill="#dcaa87"/>
+<path d="M237 245Q245 210 245 184q28 21 50 20 37 2 59-22 16 36 18 55l-7-51q-30-62-95-39-33 10-42 49Z" fill="#223b42"/>
+<path d="M257 257q13-9 28-2m24-1q16-9 29 1" stroke="#523e37" stroke-width="4" stroke-linecap="round" fill="none"/><circle cx="274" cy="266" r="3.6" fill="#273941"/><circle cx="323" cy="265" r="3.6" fill="#273941"/><path d="M298 268l-6 25q9 5 16 0" fill="none" stroke="#b97d63" stroke-width="3" stroke-linecap="round"/><path d="M277 313q22 18 45 0" fill="none" stroke="#aa5f59" stroke-width="4" stroke-linecap="round"/>
+<!-- academic cap -->
+<path d="M207 173L293 133 395 174 306 210Z" fill="#0b2e4c"/><path d="M206 173v-16L292 111l104 48v15l-90 38Z" fill="#184d6d"/><path d="M250 187q53-24 107 0v19q-54 27-107 0Z" fill="#0e344c"/><path d="M389 166l24 93" stroke="#e7ad55" stroke-width="5" stroke-linecap="round"/><path d="M412 250l-10 27h25Z" fill="#e6b258"/>
+<!-- rolled diploma -->
+<g transform="translate(377 461) rotate(-27)"><rect x="0" y="0" width="39" height="113" rx="15" fill="url(#shirt)"/><rect x="-2" y="45" width="43" height="17" rx="3" fill="#e3aa5a"/><rect x="8" y="45" width="8" height="17" fill="#c58539"/></g>
+<!-- foreground botanical -->
+<path d="M76 586Q98 521 84 476m-2 73q-35-10-37-43m38 36q39-16 41-48" fill="none" stroke="#1f8c86" stroke-width="7" stroke-linecap="round"/><path d="M550 586q15-55 44-85m-35 55q41-21 43-47" fill="none" stroke="#388e88" stroke-width="7" stroke-linecap="round"/>
+</svg>
