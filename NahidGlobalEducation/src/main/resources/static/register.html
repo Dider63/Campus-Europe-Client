@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eaf8ff">
+  <title>Create account | Nahid Global Education</title>
+  <link rel="icon" type="image/png" href="/images/nahid-global-education-logo.png">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/auth-visa-template.css">
+  <script defer src="/js/app.js"></script>
+  <script defer src="/js/auth.js"></script>
+</head>
+<body class="auth-page auth-template-v2 auth-template-v3">
+  <header class="auth-template-header">
+    <a class="auth-template-brand" href="/" aria-label="Nahid Global Education home">
+      <img src="/images/nahid-global-education-logo.png" alt="Nahid Global Education logo">
+      <span><strong>Nahid</strong><small>Global Education</small></span>
+    </a>
+    <a class="auth-top-home" href="/">Back to home</a>
+  </header>
+  <main class="auth-shell auth-shell-register">
+    <section class="auth-aside" aria-labelledby="auth-intro-title">
+      <span class="eyebrow">START WITH CONFIDENCE</span>
+      <h1 id="auth-intro-title">Make room for<br>a world of<br>possibilities.</h1>
+      <p>Create your user profile and keep your destination research, academic details, documents, and application updates together.</p>
+      <strong class="auth-tagline">YOUR JOURNEY, YOUR NEXT STEP<span aria-hidden="true"> ✦</span></strong>
+    </section>
+    <section class="auth-card" aria-labelledby="auth-card-title">
+      <div class="auth-card-heading">
+        <img src="/images/nahid-global-education-logo.png" alt="Nahid Global Education logo">
+        <h2 id="auth-card-title">Create your account</h2>
+        <span class="auth-card-label">CREATE YOUR USER ACCOUNT</span>
+        <p>Start your application journey with Nahid Global Education.</p>
+      </div>
+      <form id="register-form" class="stack-form">
+        <label>Full name
+          <input name="fullName" type="text" required maxlength="150" autocomplete="name" placeholder="Your full name">
+        </label>
+        <div class="form-grid">
+          <label>Username
+            <input name="username" type="text" required minlength="4" maxlength="80" autocomplete="username" placeholder="Choose a username">
+          </label>
+          <label>Email
+            <input name="email" type="email" required maxlength="254" autocomplete="email" placeholder="you@example.com">
+          </label>
+        </div>
+        <label>Password
+          <input name="password" type="password" required minlength="8" maxlength="200" autocomplete="new-password" placeholder="At least 8 characters">
+          <small>Use at least 8 characters.</small>
+        </label>
+        <div class="form-grid">
+          <label>Phone
+            <input name="phone" type="tel" maxlength="30" autocomplete="tel" placeholder="Optional">
+          </label>
+          <label>Nationality
+            <select name="nationalityCountryId" required><option value="">Loading countries…</option></select>
+          </label>
+        </div>
+        <button class="button button-full" type="submit">Create user account</button>
+      </form>
+      <p class="auth-switch">Already registered? <a href="/login.html">Sign in</a></p>
+    </section>
+  </main>
+</body>
+</html>
